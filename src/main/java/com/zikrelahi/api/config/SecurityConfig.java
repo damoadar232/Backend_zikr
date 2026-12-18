@@ -42,6 +42,8 @@ public class SecurityConfig {
                                                 .requestMatchers(HttpMethod.GET, "/api/v1/quran/**").permitAll()
                                                 .requestMatchers(HttpMethod.GET, "/api/v1/lyrics/**").permitAll()
                                 .requestMatchers(HttpMethod.GET, "/api/v1/artists/**").permitAll()
+                                .requestMatchers(HttpMethod.GET, "/api/v1/services/**").permitAll()
+                                .requestMatchers(HttpMethod.GET, "/api/v1/portfolio/**").permitAll()
                                 .requestMatchers(HttpMethod.GET, "/api/v1/books").permitAll()
                                                 .requestMatchers(HttpMethod.GET, "/api/public/audios/**").permitAll()
                                                 .requestMatchers(HttpMethod.GET, "/api/public/audio-categories").permitAll()
